@@ -2,7 +2,7 @@
 
 **aVa** is Action-Based Decentralized Reputation Landscape for any users.
 
-We are using Internet Identity (II) from [Internet Computer](https://internetcomputer.org) for identify users.
+We are using [Internet Identity (II)](https://identity.ic0.app) from [Internet Computer](https://internetcomputer.org) for identify users.
 
 Now small [prototype](https://ksayv-myaaa-aaaan-qedxq-cai.icp0.io) of our system is ready.
 
