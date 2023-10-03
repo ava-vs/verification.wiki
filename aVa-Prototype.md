@@ -35,6 +35,10 @@ Every user has account with his principal's name from Internet Identity
 
 Branch is an area of knowledge or interest, such as "IT" or "Math". Every branch has text name and id.
 
+#### Nesting of branches
+
+
+
 ### Balance
 
 Reputation balance is a sum of all subaccount balances exclude "0" and "1" subaccounts.
