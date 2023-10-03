@@ -65,3 +65,8 @@
 `}`
 </code>
 
+### Repositories
+
+1. [Doctoken (DIP721 and ICRC-7)](https://github.com/ava-vs/ava-immutable/tree/demo)
+2. [Dynamic NFT (DIP721)](https://github.com/ava-vs/dNFT/tree/master)
+3. [Verification (Reputation + Reputation tokens + Ledger (ICRC-1) + Verification (Controller + Doctoken and dNFT integration)](https://github.com/ava-vs/verification/tree/deps)
