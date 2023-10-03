@@ -31,13 +31,28 @@ Every user has account with his principal's name from Internet Identity
 2. #1 subaccount is incenitive subaccount;
 3. other subaccounts are branch ids.
 
+#### Branches
+
+Branch is an area of knowledge or interest, such as "IT" or "Math". Every branch has text name and id.
+
 ### Balance
 
 Reputation balance is a sum of all subaccount balances exclude "0" and "1" subaccounts.
 
-## Main Reputation 
+## Experts 
+
+Any user with a branch balance above 5 is called an expert in this branch.
 
 ## Shared Reputation
+
+Each expert will receive some tokens to the "0" subaccount every day. We call this "shared tokens" or "shared reputation".
+
+Shared reputation does not appear on the user's balance and is only used to react to the work of other members.
+
+When an expert marks a work as professional ("gives it a like"), he/she initiates a series of operations:
+- 1 token is burned from the balance of his "0" subaccount;
+- 1 reputation token is added to the author's subaccount for the first document tag ("branch of knowledge");
+- a certain number of tokens is added to the expert's "1" subaccount ("incentive subaccount").
 
 ## Incentive Reputation
 
