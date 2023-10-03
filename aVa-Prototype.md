@@ -12,8 +12,7 @@
 
 1. Develop a prototype of the verification system: Create a prototype of a system that allows users to receive a link to a verified document with an attached link to the author's dynamic NFT. 
 2. Development of a reputation system prototype: Development of a prototype system that allows users to log in, view a list of documents and their authors, and increase/decrease the reputation of the author of each document.
-3. Documentation.
-    Use cases: 
+3. Use cases: 
      - user authorization; 
      - uploading a link to a document; 
      - creating a document's NFT; 
