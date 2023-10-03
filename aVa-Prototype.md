@@ -4,17 +4,15 @@
 
 **Milestone 1** (half-way point,  weeks 2-3)
 
-2.1 Develop a prototype of the dNFT module: Create a dynamic NFT that will change depending on changing metadata (support ICRC-7 and DIP20).
-``
-2.2 Frontend and backend for uploading links to electronic documents and forming a NFT based on it.
+1. Develop a prototype of the dNFT module: Create a dynamic NFT that will change depending on changing metadata (support ICRC-7 and DIP20).
+
+2. Frontend and backend for uploading links to electronic documents and forming a NFT based on it.
 
 **Milestone 2** (final deliverable, weeks 4-5)
 
-3.1 Develop a prototype of the verification system: Create a prototype of a system that allows users to receive a link to a verified document with an attached link to the author's dynamic NFT. 
-
-3.2 Development of a reputation system prototype: Development of a prototype system that allows users to log in, view a list of documents and their authors, and increase/decrease the reputation of the author of each document.
-
-3.3 Documentation.
+1. Develop a prototype of the verification system: Create a prototype of a system that allows users to receive a link to a verified document with an attached link to the author's dynamic NFT. 
+2. Development of a reputation system prototype: Development of a prototype system that allows users to log in, view a list of documents and their authors, and increase/decrease the reputation of the author of each document.
+3. Documentation.
     Use cases: 
      - user authorization; 
      - uploading a link to a document; 
@@ -24,6 +22,7 @@
 
 
 ### Canisters
+<code>
 `{`
   `"ledger": {`
     `"ic": "oeuak-faaaa-aaaan-qedpa-cai"`
@@ -41,7 +40,7 @@
     `"ic": "ksayv-myaaa-aaaan-qedxq-cai"`
   `}`
 `}`
-
+</code>
 #### deps:
 `{`
   `"canisters": {`
