@@ -22,6 +22,7 @@
 
 
 ### Canisters
+
 <code>
 `{`
   `"ledger": {`
@@ -41,6 +42,7 @@
   `}`
 `}`
 </code>
+
 #### deps:
 `{`
   `"canisters": {`
