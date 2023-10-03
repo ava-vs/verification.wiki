@@ -31,7 +31,7 @@ Every user has account with his principal's name from Internet Identity
 2. #1 subaccount is incenitive subaccount;
 3. other subaccounts are branch ids.
 
-#### Branches
+### Branches
 
 Branch is an area of knowledge or interest, such as "IT" or "Math". Every branch has text name and id.
 
@@ -56,7 +56,7 @@ When an expert marks a work as professional ("gives it a like"), he/she initiate
 
 ## Incentive Reputation
 
-## Branches
+Subaccount "1" is a storage space for motivation tokens. They have special functions, such as reputation burn insurance, etc.
 
 ## Canisters
 
