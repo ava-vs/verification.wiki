@@ -19,13 +19,23 @@
      - creating a document's author's dNFT; 
      - changing the reputation of a document's author. 
 
+## Reputation accounts and Balance
+
+### Accounts
+
+Every user has account with his principal's name from Internet Identity
+
 ### Subaccounts
 
 1. "null" subaccount will be use as shared token wallet;
 2. #1 subaccount is incenitive subaccount;
 3. other subaccounts are branch ids.
 
-### Canisters
+### Balance
+
+Reputation balance is a sum of all subaccount balances exclude "0" and "1" subaccounts.
+
+## Canisters
 
 <code>
 `{`
