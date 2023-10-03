@@ -9,6 +9,6 @@ Now small [prototype](https://ksayv-myaaa-aaaan-qedxq-cai.icp0.io) of our system
 It implements some design patterns like MVC, Observer, Singlton, etc.
 
 
+![aVa_prototype_final](https://github.com/ava-vs/verification/assets/87578795/a4e2e0e9-8ab6-4efb-95af-a9b437ddb6e5)
 
-![scheme1](https://github.com/ava-vs/verification/assets/87578795/72a992a3-1b06-4f1b-ba28-b70fe763fd03)
 
