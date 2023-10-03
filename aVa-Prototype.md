@@ -44,6 +44,8 @@
 </code>
 
 #### deps:
+
+<code>
 `{`
   `"canisters": {`
     `"mzjoc-wiaaa-aaaan-qedaq-cai": {`
@@ -62,3 +64,5 @@
     `}`
   `}`
 `}`
+</code>
+
