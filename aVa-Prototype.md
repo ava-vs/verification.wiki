@@ -35,6 +35,14 @@ Every user has account with his principal's name from Internet Identity
 
 Reputation balance is a sum of all subaccount balances exclude "0" and "1" subaccounts.
 
+## Main Reputation 
+
+## Shared Reputation
+
+## Incentive Reputation
+
+## Branches
+
 ## Canisters
 
 <code>
