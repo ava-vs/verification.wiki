@@ -1,0 +1,59 @@
+# aVa Prototype
+
+### Roadmap Overview
+
+Milestone 1 (half-way point,  weeks 2-3)
+2.1 Develop a prototype of the dNFT module: Create a dynamic NFT that will change depending on changing metadata (support ICRC-7 and DIP20).
+2.2 Frontend and backend for uploading links to electronic documents and forming a NFT based on it.
+
+Milestone 2 (final deliverable, weeks 4-5)
+3.1 Develop a prototype of the verification system: Create a prototype of a system that allows users to receive a link to a verified document with an attached link to the author's dynamic NFT. 
+3.2 Development of a reputation system prototype: Development of a prototype system that allows users to log in, view a list of documents and their authors, and increase/decrease the reputation of the author of each document.
+3.3 Documentation.
+ Use cases: 
+- user authorization; 
+- uploading a link to a document; 
+- creating a document's NFT; 
+- creating a document's author's dNFT; 
+- changing the reputation of a document's author. 
+
+Code documentation and description of use cases.
+
+### Canisters
+{
+  "ledger": {
+    "ic": "oeuak-faaaa-aaaan-qedpa-cai"
+  },
+  "rep": {
+    "ic": "lyp2p-oiaaa-aaaan-qedqq-cai"
+  },
+  "rep_token": {
+    "ic": "odvg6-iyaaa-aaaan-qedpq-cai"
+  },
+  "ver_ii_backend": {
+    "ic": "lrmrt-yaaaa-aaaan-qedra-cai"
+  },
+  "ver_ii_frontend": {
+    "ic": "ksayv-myaaa-aaaan-qedxq-cai"
+  }
+}
+
+#### deps:
+{
+  "canisters": {
+    "mzjoc-wiaaa-aaaan-qedaq-cai": {
+      "name": "doctoken",
+      "wasm_hash": "0545a9ff2015bb7c2633353438ebcc93f0d1bb1e6f0d281dcd7904b844fbeb61",
+      "init_guide": "aVa doctoken prototype.",
+      "candid_args": "(principal)",
+      "gzip": false
+    },
+    "mmo7p-xaaaa-aaaan-qedda-cai": {
+      "name": "dnft",
+      "wasm_hash": "248493ab8347046059f485ed16bfdd9134ca6b8747b40242c176037c39a7c637",
+      "init_guide": "aVa dNFT prototype. Type any url for creating dNFT with it",
+      "candid_args": "(principal)",
+      "gzip": false
+    }
+  }
+}
