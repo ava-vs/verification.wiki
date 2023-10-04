@@ -26,7 +26,7 @@ Similarly, product reputation is generated through customer feedback on delivery
 
 The reputation system is administered by experts, participants who have demonstrated their professional competence, such as through published works, and have accumulated a certain amount of reputation themselves.
 
-Reputation badges are comprised of the highest reputation values in specific fields, represented by tags, which can be assigned by the author or by the aVa project.
+Reputation badges are comprised of the highest reputation values in specific fields, represented by tags, which can be assigned to document by the author or by the aVa project.
 
 
 ### Reputation acquisition mechanisms:
@@ -39,3 +39,10 @@ Reputation badges are comprised of the highest reputation values in specific fie
 * The reputation badge consists of 3-5 parts with the highest reputation values in the respective fields (example for a document with the tags IT, AI, Java, Robots): 
 
 Tags can be set independently by the author and/or by the aVa project.
+
+## Reputation Badge
+
+The reputation badge is a visualisation of the user's dynamic reputation soulbound non-fungible token (dNFT).
+
+The user's reputation badge could be used for various purposes, such as event tickets and badges, educational certificates and diplomas, copyright verification of books, articles and other works, etc.
+
