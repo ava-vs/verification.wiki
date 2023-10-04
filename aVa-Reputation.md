@@ -42,4 +42,4 @@ Tags can be set independently by the author and/or by the aVa project.
 
 ## Reputation Badge
 
-See Reputation Badge page
+See [Reputation Badge page](https://github.com/ava-vs/verification/wiki/Reputation-Badge-(dSBT))
