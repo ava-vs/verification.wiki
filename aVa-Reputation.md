@@ -42,7 +42,7 @@ Tags can be set independently by the author and/or by the aVa project.
 
 ## Reputation Badge
 
-The reputation badge is a visualisation of the user's dynamic reputation soulbound non-fungible token (**dNFT**).
+The reputation badge is a visualisation of the user's dynamic reputation soulbound non-fungible token (**dNFT** or **dSBT**).
 
 The user's reputation badge could be used for various purposes, such as event tickets and badges, educational certificates and diplomas, copyright verification of books, articles and other works, etc.
 
