@@ -46,4 +46,4 @@ The reputation badge is a visualisation of the user's dynamic reputation soulbou
 
 The user's reputation badge could be used for various purposes, such as event tickets and badges, educational certificates and diplomas, copyright verification of books, articles and other works, etc.
 
-_Coming soon: badge examples._ 
+_Coming soon: examples of badges_ 
