@@ -12,4 +12,8 @@ _Coming soon: dSBT Metadata_
 
 _Coming soon: How to change the dSBT Metadata_ 
 
-_Coming soon: Use-cases_ 
+## Use-cases
+
+Digital certificate with Reputation:
+ 
+![agorapp_sd_uml2](https://github.com/ava-vs/verification/assets/87578795/189e76b3-f084-47eb-8a50-4ff9f678783e)
