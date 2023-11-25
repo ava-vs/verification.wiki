@@ -6,7 +6,7 @@ The user's reputation badge could be used for various purposes, such as event ti
 
 ## Example of badge (specimen)
  
-![specimen](https://github.com/ava-vs/verification/assets/87578795/b04d8299-ceff-49c0-9abd-8dd0d3f4180d)
+![Specimen_Card](https://github.com/ava-vs/verification/assets/87578795/31450824-e96c-4fa6-bac7-e19d01c6f6d4)
 
 ## Use-cases
 
