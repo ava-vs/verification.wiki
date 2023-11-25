@@ -14,39 +14,94 @@ Digital certificate with Reputation:
  
 ![agorapp_sd_uml2](https://github.com/ava-vs/verification/assets/87578795/189e76b3-f084-47eb-8a50-4ff9f678783e)
 
-## JSON Schema
+## JSON Schema for Event
 
 ```
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
   "properties": {
-    "user": {
+    "eventType": {
       "type": "string",
-      "description": "Internet Computer publisher ID (principal)"
+      "enum": [
+        "CreateEvent",
+        "BurnEvent",
+        "CollectionCreatedEvent",
+        "CollectionUpdatedEvent",
+        "CollectionDeletedEvent",
+        "AddToCollectionEvent",
+        "RemoveFromCollectionEvent",
+        "InstantReputationUpdateEvent",
+        "AwaitingReputationUpdateEvent",
+        "NewRegistrationEvent",
+        "FeedbackSubmissionEvent",
+        "Unknown"
+      ]
     },
-    "docId": {
-      "type": "integer",
-      "description": "Doctoken ID"
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string",
+            "contentEncoding": "base64"
+          }
+        },
+        "required": [
+          "name",
+          "value"
+        ]
+      }
     },
-    "value": {
-      "type": "integer",
-      "description": "Reputation change. From 0 to 10",
-      "minimum": 0,
-      "maximum": 255
+    "tokenId": {
+      "type": [
+        "integer",
+        "null"
+      ]
     },
-    "comment": {
-      "type": "string",
-      "description": "Comment on the reason for the reputation change"
+    "owner": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "metadata": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "array",
+        "items": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "string",
+            "contentEncoding": "base64"
+          }
+        ],
+        "minItems": 2,
+        "maxItems": 2
+      }
+    },
+    "creationDate": {
+      "type": [
+        "integer",
+        "null"
+      ]
     }
   },
   "required": [
-    "user",
-    "docId",
-    "value",
-    "comment"
+    "eventType",
+    "topics"
   ]
 }
+
 ``` 
 
 _Coming soon: How to change the dSBT Metadata_ 
